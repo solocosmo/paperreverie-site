@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Reverie — at the half-light</title>
+<meta name="description" content="Paper Reverie. Seventy hand-painted lights. A contemplative deck for iOS, by Solocosmo Studios.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&family=Cardo:ital@0;1&family=Homemade+Apple&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --night:    #0F1A2E;
+    --twilight: #2A3E5F;
+    --moon:     #D9A35E;
+    --blush:    #E8B4C2;
+    --star:     #F4E8C7;
+    --gold:     #E5C26B;
+    --cream:    #ECE3D0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body { background: var(--night); color: var(--star); }
+  body {
+    font-family: 'Spectral', serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse at 30% 20%, #4A638A 0%, transparent 55%),
+      linear-gradient(180deg, #3A5278 0%, #2F4569 35%, var(--twilight) 100%);
+  }
+
+  /* Star field */
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    background-image:
+      radial-gradient(circle at 12% 14%, var(--star) 0 1.5px, transparent 2px),
+      radial-gradient(circle at 78% 8%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 22% 60%, var(--star) 0 2px, transparent 2.5px),
+      radial-gradient(circle at 88% 36%, var(--star) 0 1.5px, transparent 2px),
+      radial-gradient(circle at 48% 88%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 8% 82%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 92% 76%, var(--star) 0 1.5px, transparent 2px);
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  main { position: relative; z-index: 1; }
+
+  header {
+    text-align: center;
+    padding: 12vh 24px 6vh;
+  }
+
+  .mark {
+    width: 88px; height: 88px;
+    margin: 0 auto 28px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(217,163,94,0.7);
+    border-radius: 50%;
+    position: relative;
+  }
+  .mark svg { width: 50px; height: 50px; }
+  .mark::after {
+    content: "";
+    position: absolute; inset: -16px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(217,163,94,0.35) 0%, transparent 65%);
+    z-index: -1;
+  }
+
+  h1.title {
+    font-family: 'Italiana', serif;
+    font-size: clamp(2.8rem, 8vw, 4.4rem);
+    letter-spacing: 0.06em;
+    color: var(--star);
+    line-height: 1.0;
+    margin-bottom: 0.4em;
+  }
+  .subtitle {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    letter-spacing: 0.04em;
+    color: var(--blush);
+    margin-bottom: 2.5em;
+  }
+
+  .lede {
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.1rem;
+    max-width: 36ch;
+    margin: 0 auto;
+    color: rgba(244,232,199,0.92);
+    line-height: 1.7;
+  }
+
+  section {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 4rem 28px;
+    position: relative;
+  }
+  section + section {
+    border-top: 1px dashed rgba(217,163,94,0.25);
+  }
+  .eyebrow {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--moon);
+    opacity: 0.85;
+    display: block;
+    margin-bottom: 0.8rem;
+    text-align: center;
+  }
+  h2 {
+    font-family: 'Italiana', serif;
+    font-size: clamp(1.9rem, 4.6vw, 2.6rem);
+    letter-spacing: 0.04em;
+    color: var(--star);
+    text-align: center;
+    margin-bottom: 1.6rem;
+    line-height: 1.1;
+  }
+  p {
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.05rem;
+    color: rgba(244,232,199,0.88);
+    max-width: 56ch;
+    margin: 0 auto 1.1em;
+    text-align: center;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.4rem;
+    margin-top: 2.2rem;
+  }
+  .light {
+    background: rgba(15,26,46,0.45);
+    border: 1px solid rgba(217,163,94,0.22);
+    border-left: 2px solid var(--moon);
+    padding: 1.4rem 1.2rem;
+    border-radius: 3px;
+    text-align: left;
+  }
+  .light h3 {
+    font-family: 'Italiana', serif;
+    font-size: 1.2rem;
+    color: var(--star);
+    letter-spacing: 0.04em;
+    margin-bottom: 0.4rem;
+  }
+  .light p {
+    font-size: 0.94rem;
+    color: rgba(244,232,199,0.78);
+    margin: 0;
+    text-align: left;
+    max-width: none;
+  }
+
+  .cta {
+    text-align: center;
+    padding: 4rem 24px 6rem;
+  }
+  .cta a {
+    display: inline-block;
+    font-family: 'Italiana', serif;
+    letter-spacing: 0.4em;
+    font-size: 1rem;
+    padding: 16px 56px;
+    color: var(--moon);
+    border: 1px solid rgba(217,163,94,0.85);
+    text-decoration: none;
+    border-radius: 2px;
+  }
+  .cta a:hover { background: rgba(217,163,94,0.08); }
+
+  .links {
+    text-align: center;
+    padding: 2rem 24px 4rem;
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: rgba(244,232,199,0.72);
+  }
+  .links a {
+    color: var(--blush);
+    text-decoration: none;
+    margin: 0 0.6em;
+  }
+  .links a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center;
+    padding: 2.5rem 24px 4rem;
+    border-top: 1px dashed rgba(217,163,94,0.25);
+    margin-top: 4rem;
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: rgba(244,232,199,0.55);
+    letter-spacing: 0.06em;
+  }
+  footer .heart {
+    display: inline-block;
+    color: var(--moon);
+    font-style: normal;
+    margin: 0 0.4em;
+  }
+  footer a {
+    color: var(--blush);
+    text-decoration: none;
+  }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <path d="M100,56 C88,18 58,12 35,36 C8,64 18,112 60,148 C75,163 90,178 100,188 C110,178 125,163 140,148 C182,112 192,64 165,36 C142,12 112,18 100,44 Z"
+            transform="scale(0.75) translate(33 33)"
+            fill="#D9A35E"/>
+    </svg>
+  </div>
+  <h1 class="title">Paper Reverie</h1>
+  <div class="subtitle">— at the half-light —</div>
+  <p class="lede">Seventy hand-painted lights. A contemplative deck for iOS. The reading is the practice.</p>
+</header>
+
+<section>
+  <span class="eyebrow">— What this is —</span>
+  <h2>A deck made the slow way</h2>
+  <p>Seventy figures, painted by hand. Four lights — the Candle, the Lantern, the Hearth, the Star — and a Sunrise of fourteen named figures with longer histories.</p>
+  <p>Paper Reverie does not predict. The lights keep company at the half-light, and offer one kind of attention. The reading is the practice; the looking is the work.</p>
+</section>
+
+<section>
+  <span class="eyebrow">— The four lights —</span>
+  <h2>Four temperatures of fire</h2>
+  <div class="grid">
+    <div class="light">
+      <h3>The Candle</h3>
+      <p>Feeling. Inner heat. Emotional weather, what is burning quietly.</p>
+    </div>
+    <div class="light">
+      <h3>The Lantern</h3>
+      <p>Connection. Light carried between bodies. The relationships kept close.</p>
+    </div>
+    <div class="light">
+      <h3>The Hearth</h3>
+      <p>Home, embodiment. The rooted slow burn, the daily room.</p>
+    </div>
+    <div class="light">
+      <h3>The Star</h3>
+      <p>Seeing. Clarity. The cold clear light outside the room.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">— What's inside —</span>
+  <h2>The practice, in your pocket</h2>
+  <p>A daily light, kindled each morning. Single readings and three-light spreads, as often as you wish. The Library of all seventy lights, with upright and inverted readings for each. A Diary that keeps every reading. The patterns engine that names what's been keeping company. A quiet Sunday Weekly Read.</p>
+</section>
+
+<div class="cta">
+  <a href="#" rel="noopener">COMING SOON — iOS</a>
+</div>
+
+<div class="links">
+  <a href="terms.html">Terms of Service</a> ·
+  <a href="privacy.html">Privacy Policy</a> ·
+  <a href="https://solocosmo.etsy.com" target="_blank" rel="noopener">Etsy shop</a>
+</div>
+
+<footer>
+  Paper Reverie <span class="heart">♡</span> Solocosmo Studios <span class="heart">♡</span>
+  <a href="mailto:solocosmo@gmail.com">solocosmo@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Reverie — Terms of Service</title>
+<meta name="description" content="Terms of Service for Paper Reverie, a contemplative deck for iOS by Solocosmo Studios.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&family=Cardo:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --night:    #0F1A2E;
+    --twilight: #2A3E5F;
+    --moon:     #D9A35E;
+    --blush:    #E8B4C2;
+    --star:     #F4E8C7;
+    --gold:     #E5C26B;
+    --cream:    #ECE3D0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body { background: var(--night); color: var(--star); }
+  body {
+    font-family: 'Spectral', serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse at 30% 20%, #4A638A 0%, transparent 55%),
+      linear-gradient(180deg, #3A5278 0%, #2F4569 35%, var(--twilight) 100%);
+  }
+
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    background-image:
+      radial-gradient(circle at 12% 14%, var(--star) 0 1.5px, transparent 2px),
+      radial-gradient(circle at 78% 8%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 22% 60%, var(--star) 0 2px, transparent 2.5px),
+      radial-gradient(circle at 88% 36%, var(--star) 0 1.5px, transparent 2px),
+      radial-gradient(circle at 48% 88%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 8% 82%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 92% 76%, var(--star) 0 1.5px, transparent 2px);
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  main { position: relative; z-index: 1; }
+
+  header {
+    text-align: center;
+    padding: 8vh 24px 4vh;
+  }
+
+  .mark {
+    width: 72px; height: 72px;
+    margin: 0 auto 20px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(217,163,94,0.7);
+    border-radius: 50%;
+    position: relative;
+  }
+  .mark svg { width: 40px; height: 40px; }
+  .mark::after {
+    content: "";
+    position: absolute; inset: -12px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(217,163,94,0.30) 0%, transparent 65%);
+    z-index: -1;
+  }
+
+  h1.title {
+    font-family: 'Italiana', serif;
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    letter-spacing: 0.06em;
+    color: var(--star);
+    line-height: 1.0;
+    margin-bottom: 0.4em;
+  }
+  .subtitle {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    color: var(--blush);
+    margin-bottom: 1.5em;
+  }
+
+  article {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2rem 28px 4rem;
+  }
+
+  .eyebrow {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--moon);
+    opacity: 0.85;
+    display: block;
+    margin-bottom: 0.8rem;
+    margin-top: 2.4rem;
+  }
+
+  h2 {
+    font-family: 'Italiana', serif;
+    font-size: 1.4rem;
+    letter-spacing: 0.04em;
+    color: var(--star);
+    margin-bottom: 0.6rem;
+    line-height: 1.2;
+  }
+
+  p {
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.05rem;
+    color: rgba(244,232,199,0.88);
+    margin-bottom: 1.1em;
+  }
+
+  p a {
+    color: var(--blush);
+    text-decoration: none;
+  }
+  p a:hover { text-decoration: underline; }
+
+  .links {
+    text-align: center;
+    padding: 1rem 24px 2rem;
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: rgba(244,232,199,0.72);
+  }
+  .links a {
+    color: var(--blush);
+    text-decoration: none;
+    margin: 0 0.6em;
+  }
+  .links a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center;
+    padding: 2.5rem 24px 4rem;
+    border-top: 1px dashed rgba(217,163,94,0.25);
+    margin-top: 4rem;
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: rgba(244,232,199,0.55);
+    letter-spacing: 0.06em;
+  }
+  footer .heart {
+    display: inline-block;
+    color: var(--moon);
+    font-style: normal;
+    margin: 0 0.4em;
+  }
+  footer a {
+    color: var(--blush);
+    text-decoration: none;
+  }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <path d="M100,56 C88,18 58,12 35,36 C8,64 18,112 60,148 C75,163 90,178 100,188 C110,178 125,163 140,148 C182,112 192,64 165,36 C142,12 112,18 100,44 Z"
+            transform="scale(0.75) translate(33 33)"
+            fill="#D9A35E"/>
+    </svg>
+  </div>
+  <h1 class="title">Terms of Service</h1>
+  <div class="subtitle">— Paper Reverie —</div>
+</header>
+
+<article>
+
+  <span class="eyebrow">— What this app is —</span>
+  <h2>A contemplative practice, not a forecast</h2>
+  <p>Paper Reverie is a contemplative practice app organized around seventy original illustrated lights. It is not a fortune-telling service, not medical or psychological advice, and not a substitute for human counsel. The lights visit; they do not predict.</p>
+
+  <span class="eyebrow">— Use of the app —</span>
+  <h2>Personal, non-commercial use</h2>
+  <p>By using Paper Reverie you agree to use it for personal, non-commercial purposes. You will not redistribute, modify, reverse-engineer, or republish the light imagery, the authored field-guide text, or any other content shipped with the app. The practice and its language are the work of Solocosmo Studios.</p>
+
+  <span class="eyebrow">— Subscriptions —</span>
+  <h2>Billed through Apple</h2>
+  <p>Subscriptions are billed through your Apple ID and managed by Apple. Monthly and yearly plans renew automatically until cancelled at least 24 hours before the end of the current period. The 7-day free trial converts to a paid subscription unless cancelled before it ends. Lifetime access is a one-time purchase that does not renew. You may cancel or change your plan at any time from Settings → Subscription, which opens Apple's subscription management.</p>
+
+  <span class="eyebrow">— Privacy —</span>
+  <h2>No account, no server</h2>
+  <p>Paper Reverie holds no account system. There is no email, no password, no login. Your readings, reflections, and preferences live on your device and sync privately to your other Apple devices through iCloud. There is no Paper Reverie server. No analytics, no third-party tracking. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+  <span class="eyebrow">— Disclaimers —</span>
+  <h2>Provided as-is</h2>
+  <p>Paper Reverie is provided as-is, without warranties of any kind. The interpretations are reflective in nature and are not advice. The author is not liable for decisions made on the basis of any reading, reflection, or pattern observation surfaced by the app.</p>
+
+  <span class="eyebrow">— Changes —</span>
+  <h2>The terms may evolve</h2>
+  <p>These terms may be updated as the app evolves. Material changes will be communicated within the app. Continued use after an update constitutes acceptance.</p>
+
+  <span class="eyebrow">— Contact —</span>
+  <h2>Write to us</h2>
+  <p>Questions, concerns, or notes about the practice are welcome at <a href="mailto:solocosmo@gmail.com">solocosmo@gmail.com</a>.</p>
+
+</article>
+
+<div class="links">
+  <a href="index.html">Home</a> ·
+  <a href="privacy.html">Privacy Policy</a> ·
+  <a href="https://solocosmo.etsy.com" target="_blank" rel="noopener">Etsy shop</a>
+</div>
+
+<footer>
+  Paper Reverie <span class="heart">♡</span> Solocosmo Studios <span class="heart">♡</span>
+  <a href="mailto:solocosmo@gmail.com">solocosmo@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>

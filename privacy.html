@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Reverie — Privacy Policy</title>
+<meta name="description" content="Privacy Policy for Paper Reverie, a contemplative deck for iOS by Solocosmo Studios. No account, no server, no tracking.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&family=Cardo:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --night:    #0F1A2E;
+    --twilight: #2A3E5F;
+    --moon:     #D9A35E;
+    --blush:    #E8B4C2;
+    --star:     #F4E8C7;
+    --gold:     #E5C26B;
+    --cream:    #ECE3D0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body { background: var(--night); color: var(--star); }
+  body {
+    font-family: 'Spectral', serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse at 30% 20%, #4A638A 0%, transparent 55%),
+      linear-gradient(180deg, #3A5278 0%, #2F4569 35%, var(--twilight) 100%);
+  }
+
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    background-image:
+      radial-gradient(circle at 12% 14%, var(--star) 0 1.5px, transparent 2px),
+      radial-gradient(circle at 78% 8%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 22% 60%, var(--star) 0 2px, transparent 2.5px),
+      radial-gradient(circle at 88% 36%, var(--star) 0 1.5px, transparent 2px),
+      radial-gradient(circle at 48% 88%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 8% 82%, var(--star) 0 1px, transparent 1.5px),
+      radial-gradient(circle at 92% 76%, var(--star) 0 1.5px, transparent 2px);
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  main { position: relative; z-index: 1; }
+
+  header {
+    text-align: center;
+    padding: 8vh 24px 4vh;
+  }
+
+  .mark {
+    width: 72px; height: 72px;
+    margin: 0 auto 20px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(217,163,94,0.7);
+    border-radius: 50%;
+    position: relative;
+  }
+  .mark svg { width: 40px; height: 40px; }
+  .mark::after {
+    content: "";
+    position: absolute; inset: -12px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(217,163,94,0.30) 0%, transparent 65%);
+    z-index: -1;
+  }
+
+  h1.title {
+    font-family: 'Italiana', serif;
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    letter-spacing: 0.06em;
+    color: var(--star);
+    line-height: 1.0;
+    margin-bottom: 0.4em;
+  }
+  .subtitle {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    color: var(--blush);
+    margin-bottom: 1.5em;
+  }
+
+  article {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2rem 28px 4rem;
+  }
+
+  .eyebrow {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--moon);
+    opacity: 0.85;
+    display: block;
+    margin-bottom: 0.8rem;
+    margin-top: 2.4rem;
+  }
+
+  h2 {
+    font-family: 'Italiana', serif;
+    font-size: 1.4rem;
+    letter-spacing: 0.04em;
+    color: var(--star);
+    margin-bottom: 0.6rem;
+    line-height: 1.2;
+  }
+
+  p {
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.05rem;
+    color: rgba(244,232,199,0.88);
+    margin-bottom: 1.1em;
+  }
+
+  p a {
+    color: var(--blush);
+    text-decoration: none;
+  }
+  p a:hover { text-decoration: underline; }
+
+  .lede {
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.15rem;
+    color: rgba(244,232,199,0.92);
+    margin-bottom: 1.4em;
+    border-left: 2px solid rgba(217,163,94,0.5);
+    padding-left: 1.2em;
+  }
+
+  .links {
+    text-align: center;
+    padding: 1rem 24px 2rem;
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: rgba(244,232,199,0.72);
+  }
+  .links a {
+    color: var(--blush);
+    text-decoration: none;
+    margin: 0 0.6em;
+  }
+  .links a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center;
+    padding: 2.5rem 24px 4rem;
+    border-top: 1px dashed rgba(217,163,94,0.25);
+    margin-top: 4rem;
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: rgba(244,232,199,0.55);
+    letter-spacing: 0.06em;
+  }
+  footer .heart {
+    display: inline-block;
+    color: var(--moon);
+    font-style: normal;
+    margin: 0 0.4em;
+  }
+  footer a {
+    color: var(--blush);
+    text-decoration: none;
+  }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <path d="M100,56 C88,18 58,12 35,36 C8,64 18,112 60,148 C75,163 90,178 100,188 C110,178 125,163 140,148 C182,112 192,64 165,36 C142,12 112,18 100,44 Z"
+            transform="scale(0.75) translate(33 33)"
+            fill="#D9A35E"/>
+    </svg>
+  </div>
+  <h1 class="title">Privacy Policy</h1>
+  <div class="subtitle">— What we keep, what we don't —</div>
+</header>
+
+<article>
+
+  <p class="lede">The lights visit; the diary keeps; nothing leaves your devices.</p>
+
+  <span class="eyebrow">— No account —</span>
+  <h2>No email, no password, no login</h2>
+  <p>Paper Reverie does not have an account system. You don't sign up. We don't know who you are.</p>
+
+  <span class="eyebrow">— Your data —</span>
+  <h2>Lives on your device</h2>
+  <p>Your readings, reflections, and preferences live on your device, synced privately to your other Apple devices through your iCloud account. Apple sees encrypted data only. Paper Reverie never sees any of it — there is no Paper Reverie server.</p>
+
+  <span class="eyebrow">— No tracking —</span>
+  <h2>No analytics, no third parties</h2>
+  <p>No analytics, no tracking, no third-party SDKs. The app doesn't phone home. We don't measure how often you draw, what you draw, what you write, or how long you linger. We can't, because nothing leaves the device.</p>
+
+  <span class="eyebrow">— Subscriptions —</span>
+  <h2>Handled by Apple</h2>
+  <p>If you subscribe, Apple processes the payment under your Apple ID and tells the app whether your subscription is active. We see only the entitlement — never your name, email, payment details, or purchase history. Apple's privacy policy governs that data. See the <a href="terms.html">Terms of Service</a> for the full subscription terms.</p>
+
+  <span class="eyebrow">— Children —</span>
+  <h2>Not directed at children under 13</h2>
+  <p>Paper Reverie is a contemplative app for adults. It is not directed at children under 13 and we do not knowingly collect any data from them (or anyone — see above).</p>
+
+  <span class="eyebrow">— Changes —</span>
+  <h2>If this policy changes</h2>
+  <p>If this policy ever changes, the updated version will appear here and inside the app. Continued use after an update constitutes acceptance of the change.</p>
+
+  <span class="eyebrow">— Contact —</span>
+  <h2>Questions about your data</h2>
+  <p>For questions about your data or this policy, write to <a href="mailto:solocosmo@gmail.com">solocosmo@gmail.com</a>.</p>
+
+</article>
+
+<div class="links">
+  <a href="index.html">Home</a> ·
+  <a href="terms.html">Terms of Service</a> ·
+  <a href="https://solocosmo.etsy.com" target="_blank" rel="noopener">Etsy shop</a>
+</div>
+
+<footer>
+  Paper Reverie <span class="heart">♡</span> Solocosmo Studios <span class="heart">♡</span>
+  <a href="mailto:solocosmo@gmail.com">solocosmo@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>
